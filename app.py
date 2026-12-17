@@ -45,7 +45,7 @@ PAGE = """
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Two-Tier Notes</title>
+<title>Two-Tier Notes by sajna</title>
 <style>
 body{font-family:Arial,sans-serif;background:#f4f6f8;margin:0;color:#202833}
 main{max-width:760px;margin:45px auto;padding:28px;background:white;border-radius:12px;box-shadow:0 4px 18px #0001}
